@@ -1,0 +1,6 @@
+Camión,Viaje,Tipo,Origen,Destino,Clientes,Carga (kg),Habitantes equivalentes,Distancia (km),Galones,Costo ($),Duración,Aprox (h),Recolección (h),Descarga+relleno (h),Retorno (h),CO2 (kg),CO (kg),Tiempo total (h),Mantenimiento (USD),Combustible (USD),Zona,Tipo día
+1,1,Recolección,Garaje,Relleno,159,9684.11,8554.87,61.04,24.42,304.7,6h 27m,0.38,4.0,1.18,0.89,249.31,0.7753,6.445,59.03,73.72,8,otro
+2,1,Recolección,Garaje,Relleno,156,8591.46,7589.63,59.56,23.82,301.47,6h 26m,0.37,3.99,1.18,0.89,243.25,0.7564,6.435,57.6,71.93,8,otro
+3,1,Recolección,Garaje,Relleno,162,8475.43,7487.13,59.27,23.71,300.85,6h 25m,0.38,3.94,1.21,0.89,242.08,0.7528,6.422,57.32,71.58,8,otro
+4,1,Recolección,Garaje,Relleno,158,6665.6,5888.34,61.5,24.6,305.68,6h 24m,0.36,3.99,1.17,0.89,251.16,0.781,6.406,59.47,74.26,8,otro
+5,1,Recolección,Garaje,Relleno,96,4775.54,4218.68,53.74,21.5,288.81,5h 10m,0.41,2.72,1.15,0.89,219.48,0.6825,5.169,51.97,64.9,8,otro

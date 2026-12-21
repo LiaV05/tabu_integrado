@@ -1,0 +1,5 @@
+Grupo,Algoritmo,Rutas_semana,Toneladas_semana,Km_semana,Horas_ruta_semana,Galones_diesel_semana,CO2_kg_semana,CO_kg_semana_referencial,Costo_USD_semana,Costo_USD_t,Observaciones
+Nuestro grupo,Clarke & Wright + mejoras,149,1432.17,8670.53,838.432,3468.21,35410.45,110.1158,44475.49,31.05,Resultado generado por este optimizador; CO es escenario bibliográfico Euro VI.
+Grupo 2,Completar,,,,,,,,,,Ingresar resultados del otro grupo con los mismos supuestos y cobertura.
+Grupo 3,Completar,,,,,,,,,,Ingresar resultados del otro grupo con los mismos supuestos y cobertura.
+Grupo 4,Completar,,,,,,,,,,Ingresar resultados del otro grupo con los mismos supuestos y cobertura.
